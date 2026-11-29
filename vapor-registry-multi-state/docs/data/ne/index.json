@@ -6,8 +6,21 @@
   "source_file_url": "https://revenue.nebraska.gov/sites/default/files/doc/cig/cert_dir_ends_mfrs.xlsx",
   "latest_csv_file": "data/ne/latest.csv",
   "latest_json_file": "data/ne/latest.json",
-  "latest_change_file": "data/ne/changes/2026-11-28.json",
+  "latest_change_file": "data/ne/changes/2026-11-29.json",
   "history": [
+    {
+      "date": "2026-11-29",
+      "file": "data/ne/changes/2026-11-29.json",
+      "row_count": 3658,
+      "counts": {
+        "added": 0,
+        "removed": 0,
+        "changed": 0
+      },
+      "source_file_url": "https://revenue.nebraska.gov/sites/default/files/doc/cig/cert_dir_ends_mfrs.xlsx",
+      "source_page_last_modified": null,
+      "generated_at_utc": "2026-11-29T18:40:25.411540+00:00"
+    },
     {
       "date": "2026-11-28",
       "file": "data/ne/changes/2026-11-28.json",
@@ -1164,19 +1177,6 @@
       "source_file_url": "https://revenue.nebraska.gov/sites/default/files/doc/cig/cert_dir_ends_mfrs.xlsx",
       "source_page_last_modified": null,
       "generated_at_utc": "2026-09-01T14:51:04.216030+00:00"
-    },
-    {
-      "date": "2026-08-31",
-      "file": "data/ne/changes/2026-08-31.json",
-      "row_count": 3561,
-      "counts": {
-        "added": 0,
-        "removed": 0,
-        "changed": 0
-      },
-      "source_file_url": "https://revenue.nebraska.gov/sites/default/files/doc/cig/cert_dir_ends_mfrs.xlsx",
-      "source_page_last_modified": null,
-      "generated_at_utc": "2026-08-31T17:36:16.395596+00:00"
     }
   ]
 }
