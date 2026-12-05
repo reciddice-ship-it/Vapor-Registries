@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T19:00:19.580098+00:00",
+  "generated_at_utc": "2026-12-05T18:45:26.653793+00:00",
   "states": [
     {
       "state": "NC",
@@ -9,8 +9,21 @@
       "source_file_url": "https://files.nc.gov/dor/2026-12/ApprovedVaporProducts%2011.30.2026_2.csv?VersionId=5sSagMDkI4bL0kVcG11oT_JyMHumdg6R",
       "latest_csv_file": "data/nc/latest.csv",
       "latest_json_file": "data/nc/latest.json",
-      "latest_change_file": "data/nc/changes/2026-12-04.json",
+      "latest_change_file": "data/nc/changes/2026-12-05.json",
       "history": [
+        {
+          "date": "2026-12-05",
+          "file": "data/nc/changes/2026-12-05.json",
+          "row_count": 864,
+          "counts": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          },
+          "source_file_url": "https://files.nc.gov/dor/2026-12/ApprovedVaporProducts%2011.30.2026_2.csv?VersionId=5sSagMDkI4bL0kVcG11oT_JyMHumdg6R",
+          "source_page_last_modified": "12/01/2026",
+          "generated_at_utc": "2026-12-05T18:45:26.653793+00:00"
+        },
         {
           "date": "2026-12-04",
           "file": "data/nc/changes/2026-12-04.json",
@@ -1167,19 +1180,6 @@
           "source_file_url": "https://files.nc.gov/dor/2026-09/ApprovedVaporProducts%2008.26.2026.csv?VersionId=LIwY.Y5JD2iF4hQVxjt0XEK7HnCC_WEa",
           "source_page_last_modified": "09/01/2026",
           "generated_at_utc": "2026-09-06T13:39:54.988861+00:00"
-        },
-        {
-          "date": "2026-09-05",
-          "file": "data/nc/changes/2026-09-05.json",
-          "row_count": 818,
-          "counts": {
-            "added": 0,
-            "removed": 0,
-            "changed": 0
-          },
-          "source_file_url": "https://files.nc.gov/dor/2026-09/ApprovedVaporProducts%2008.26.2026.csv?VersionId=LIwY.Y5JD2iF4hQVxjt0XEK7HnCC_WEa",
-          "source_page_last_modified": "09/01/2026",
-          "generated_at_utc": "2026-09-05T13:26:38.982380+00:00"
         }
       ]
     },
@@ -1191,8 +1191,21 @@
       "source_file_url": "https://revenue.nebraska.gov/sites/default/files/doc/cig/cert_dir_ends_mfrs.xlsx",
       "latest_csv_file": "data/ne/latest.csv",
       "latest_json_file": "data/ne/latest.json",
-      "latest_change_file": "data/ne/changes/2026-12-04.json",
+      "latest_change_file": "data/ne/changes/2026-12-05.json",
       "history": [
+        {
+          "date": "2026-12-05",
+          "file": "data/ne/changes/2026-12-05.json",
+          "row_count": 3658,
+          "counts": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          },
+          "source_file_url": "https://revenue.nebraska.gov/sites/default/files/doc/cig/cert_dir_ends_mfrs.xlsx",
+          "source_page_last_modified": null,
+          "generated_at_utc": "2026-12-05T18:45:26.653793+00:00"
+        },
         {
           "date": "2026-12-04",
           "file": "data/ne/changes/2026-12-04.json",
@@ -2349,19 +2362,6 @@
           "source_file_url": "https://revenue.nebraska.gov/sites/default/files/doc/cig/cert_dir_ends_mfrs.xlsx",
           "source_page_last_modified": null,
           "generated_at_utc": "2026-09-06T13:39:54.988861+00:00"
-        },
-        {
-          "date": "2026-09-05",
-          "file": "data/ne/changes/2026-09-05.json",
-          "row_count": 3566,
-          "counts": {
-            "added": 7,
-            "removed": 2,
-            "changed": 0
-          },
-          "source_file_url": "https://revenue.nebraska.gov/sites/default/files/doc/cig/cert_dir_ends_mfrs.xlsx",
-          "source_page_last_modified": null,
-          "generated_at_utc": "2026-09-05T13:26:38.982380+00:00"
         }
       ]
     }
