@@ -1,0 +1,77 @@
+{
+  "state": "NE",
+  "state_name": "Nebraska",
+  "generated_at_utc": "2026-12-17T16:30:11.770989+00:00",
+  "source_url": "https://revenue.nebraska.gov/businesses/cigarettes-other-tobacco-products",
+  "source_file_url": "https://revenue.nebraska.gov/sites/default/files/doc/cig/cert_dir_ends_mfrs.xlsx",
+  "source_content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "source_page_last_modified": null,
+  "row_count": 3658,
+  "columns": [
+    "Legal Name",
+    "DBA",
+    "Product Name",
+    "SKU",
+    "Package UPC",
+    "Units per Package",
+    "mL per Unit",
+    "Product Category",
+    "Characterizing Flavor",
+    "Date Added to Directory"
+  ],
+  "identity_columns_used": [
+    "Package UPC",
+    "SKU",
+    "Legal Name",
+    "Product Name"
+  ],
+  "display_columns": [
+    "Legal Name",
+    "DBA",
+    "Product Name",
+    "SKU",
+    "Package UPC",
+    "Units per Package",
+    "mL per Unit",
+    "Product Category",
+    "Characterizing Flavor",
+    "Date Added to Directory"
+  ],
+  "compared_to_snapshot": "2026-12-16.csv",
+  "counts": {
+    "added": 1,
+    "removed": 1,
+    "changed": 0
+  },
+  "changes": {
+    "added": [
+      {
+        "Legal Name": "7 Daze LLC",
+        "DBA": "7 Daze LLC",
+        "Product Name": "Liqmate - Speamint Blast - 30ml - 50mg",
+        "SKU": "Liqmate - Speamint Blast - 30ml - 50mg",
+        "Package UPC": "716203269563",
+        "Units per Package": "1",
+        "mL per Unit": "30",
+        "Product Category": "E-liquid",
+        "Characterizing Flavor": "Spearmint",
+        "Date Added to Directory": "2025-12-18"
+      }
+    ],
+    "removed": [
+      {
+        "Legal Name": "7 Daze LLC",
+        "DBA": "7 Daze LLC",
+        "Product Name": "Liqmate - Speamint Blast - 30ml - 50mg",
+        "SKU": "Liqmate - Speamint Blast - 30ml - 50mg",
+        "Package UPC": "716203269763",
+        "Units per Package": "1",
+        "mL per Unit": "30",
+        "Product Category": "E-liquid",
+        "Characterizing Flavor": "Spearmint",
+        "Date Added to Directory": "2025-12-18"
+      }
+    ],
+    "changed": []
+  }
+}
