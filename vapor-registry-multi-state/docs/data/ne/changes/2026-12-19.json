@@ -1,0 +1,100 @@
+{
+  "state": "NE",
+  "state_name": "Nebraska",
+  "generated_at_utc": "2026-12-19T15:27:17.263289+00:00",
+  "source_url": "https://revenue.nebraska.gov/businesses/cigarettes-other-tobacco-products",
+  "source_file_url": "https://revenue.nebraska.gov/sites/default/files/doc/cig/cert_dir_ends_mfrs.xlsx",
+  "source_content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "source_page_last_modified": null,
+  "row_count": 3691,
+  "columns": [
+    "Legal Name",
+    "DBA",
+    "Product Name",
+    "SKU",
+    "Package UPC",
+    "Units per Package",
+    "mL per Unit",
+    "Product Category",
+    "Characterizing Flavor",
+    "Date Added to Directory"
+  ],
+  "identity_columns_used": [
+    "Package UPC",
+    "SKU",
+    "Legal Name",
+    "Product Name"
+  ],
+  "display_columns": [
+    "Legal Name",
+    "DBA",
+    "Product Name",
+    "SKU",
+    "Package UPC",
+    "Units per Package",
+    "mL per Unit",
+    "Product Category",
+    "Characterizing Flavor",
+    "Date Added to Directory"
+  ],
+  "compared_to_snapshot": "2026-12-18.csv",
+  "counts": {
+    "added": 4,
+    "removed": 0,
+    "changed": 0
+  },
+  "changes": {
+    "added": [
+      {
+        "Legal Name": "Coastal Clouds LLC",
+        "DBA": "Coastal Clouds",
+        "Product Name": "Coastal Clouds - Peach Tart 100ml 6mg",
+        "SKU": "PCT100-6",
+        "Package UPC": "791684120282",
+        "Units per Package": "1",
+        "mL per Unit": "100",
+        "Product Category": "E-liquid",
+        "Characterizing Flavor": "Fruits",
+        "Date Added to Directory": "2026-12-18"
+      },
+      {
+        "Legal Name": "Coastal Clouds LLC",
+        "DBA": "Coastal Clouds",
+        "Product Name": "Coastal Clouds - Apple Tart 100ml 6mg",
+        "SKU": "APT100-6",
+        "Package UPC": "791684120251",
+        "Units per Package": "1",
+        "mL per Unit": "100",
+        "Product Category": "E-liquid",
+        "Characterizing Flavor": "Fruits",
+        "Date Added to Directory": "2026-12-18"
+      },
+      {
+        "Legal Name": "Coastal Clouds LLC",
+        "DBA": "Coastal Clouds",
+        "Product Name": "Coastal Clouds - Peach Tart 100ml 3mg",
+        "SKU": "PCT100-3",
+        "Package UPC": "791684120275",
+        "Units per Package": "1",
+        "mL per Unit": "100",
+        "Product Category": "E-liquid",
+        "Characterizing Flavor": "Fruits",
+        "Date Added to Directory": "2026-12-18"
+      },
+      {
+        "Legal Name": "Coastal Clouds LLC",
+        "DBA": "Coastal Clouds",
+        "Product Name": "Coastal Clouds - Apple Tart 100ml 3mg",
+        "SKU": "APT100-3",
+        "Package UPC": "791684120244",
+        "Units per Package": "1",
+        "mL per Unit": "100",
+        "Product Category": "E-liquid",
+        "Characterizing Flavor": "Fruits",
+        "Date Added to Directory": "2026-12-18"
+      }
+    ],
+    "removed": [],
+    "changed": []
+  }
+}
